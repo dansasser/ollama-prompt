@@ -52,6 +52,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.2.2] - 2026-12-28
+
+### Fixed
+
+- Updated the author blog link in the package description to https://dansasser.blog.
+
 ## [1.2.1] - 2026-11-17
 
 ### Fixed
