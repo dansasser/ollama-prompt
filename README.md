@@ -294,7 +294,7 @@ MIT License - see [LICENSE](LICENSE) file for details.
 
 **Author:** [Daniel T. Sasser II](./AUTHOR)
 - GitHub: [github.com/dansasser](https://github.com/dansasser)
-- Blog: [dansasser.me](https://dansasser.me)
+- Blog: [dansasser.blog](https://dansasser.blog)
 
 **Built With:**
 - [Ollama](https://ollama.com) - Local LLM runtime
